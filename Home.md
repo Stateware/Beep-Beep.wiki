@@ -1,4 +1,6 @@
-Welcome to the Beep-Beep wiki! This wiki contains important documentation in regards to Beep Beep--its creation, development, and design. 
+Welcome to the Beep-Beep wiki! 
+
+This wiki contains important documentation in regards to Beep Beep--its creation, development, and design. 
 
 **What is Beep Beep?**
 

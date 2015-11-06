@@ -5,3 +5,7 @@ This wiki contains important documentation in regards to Beep Beep--its creation
 ###What is Beep Beep?
 
 Beep Beep is a traffic system creator and simulator designed for the class STATEWARE (Students Taking Advantage of Their Education While Advancing Research Efforts) in conjunction with Vikash Gayah--a Civil Engineering Professor at the Pennsylvania State University. 
+
+Beep Beep consists of three main elements: **the Build View**, **the Compiler**, and **the Sim View.**
+
+With this workflow a user can create a traffic system, ensure that it is a valid and connected traffic system, and see how cars will react in said system. 

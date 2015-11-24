@@ -3,6 +3,9 @@ The Build View is the section of the Beep Beep project that allows the user to c
 
 The inspector is the UI on the right side of the screen. This is the largest control menu in Build View, and is expected to be the menu most used. It contains a button labeled "Node" to spawn a node, and a button labeled "Link" to create a link. The UI elements below the Node button activates when nodes have been selected, which allows the user to edit properties of the selected nodes. The same pattern applies to the link menu, which is only active where there exists two nodes selected that contain a link.
 
+## Requirements of Build View
+TBW
+
 ## Elements of Build View
 The main building blocks of the build view are the Node and Link. This allows for a simple building space which still allows for the creation of a complex traffic system. 
 
@@ -35,7 +38,22 @@ TODO
 ### Background Selection 
 In the upper left hand corner of the Build View, there is the ability for the user to select an image to be set as the background of the Build View and Sim View. This is for the use case of a user trying to mimic an already existing traffic system and wanting to see the real world applications of the simulation. If no background is chosen, the background of the Build View will remain black and the background of the Sim View will remain white to provide a clean (yet discernible) UI. 
 
-## Backlogs
+## C# Files
+### BuildViewBackground.cs
+### BuildViewLink.cs
+### BuildViewNode.cs
+### BuildViewSelectionHandler.cs
+### Compiler.cs
+This file contains the workings for the Compiler (more on the compiler in the Compiler Section)
+
+### ErrorView.cs
+### FileBrowser.cs
+### GUILayoutx.cs
+### ImageFileFinder.cs
+### Link.cs
+### Node.cs
+
+## Backlog Tasks
 The following are tasks that Team Beep Beep will like to implement in the future.
 ### Anchoring Nodes
 ### Undo and Redo Button

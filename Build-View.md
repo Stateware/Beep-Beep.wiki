@@ -55,9 +55,21 @@ This file contains the workings for the Compiler (more on the compiler in the Co
 
 ## Backlog Tasks
 The following are tasks that Team Beep Beep will like to implement in the future.
+
 ### Anchoring Nodes
+We would like to have a button, most likely in the inspector view when a node is selected, that would allow the user to essentially pin nodes to their current position (so they do not accidentally move it later, potentially allowing for error in the system). A user can also un-anchor a node to allow them to move around the canvas once more.
+
 ### Undo and Redo Button
+Like any text editor or building software, we would like the ability to have an undo and redo function to the building aspect of Beep Beep to have a more well-rounded experience.
+
 ### Listing in Inspector View (for order of direction)
+When a user clicks a number of nodes or a link, the inspector view should list the Ids of the nodes in the order they were selected (or in the case of a link, the order of source to destination if a unidirectional road). This would help a user either determine the current direction or the new direction if a link should be added between nodes. This would also further help a user know the Id number of the nodes.
+
 ### Fully Fleshed Out Settings View
+Currently, there is not a settings menu for Beep Beep. In the future, we would like a more fleshed out settings window for both Build View and Sim View. In such menu should be the background propagation setting along with other features (for example, the ability to save your current system or load a system).
+
 ### User Walkthrough 
+While many features of our UI are intuitive, we would like to have an FAQ or help page for new users in order to cut down on time taken to learn how to use our system. This could potentially be added to the settings page or a button at the top of the screen.
+
 ### Tab Button for Switching Directions of Links
+We would like to have a key shortcut (tab) for the user to cycle through directions for a selected link (or selected nodes). This would allow for a faster traffic system creation. 

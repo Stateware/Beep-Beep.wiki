@@ -19,3 +19,6 @@ To activate the compiler, and the move to the Simulation View, a user only has t
 - Fetches all nodes
 - Determine if nodes are all connected to at least one link
 - Changes disconnected node's sprite component
+
+## C# Files
+### Compiler.cs

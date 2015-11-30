@@ -4,7 +4,7 @@ The Build View is the section of the Beep Beep project that allows the user to c
 The inspector is the UI on the right side of the screen. This is the largest control menu in Build View, and is expected to be the menu most used. It contains a button labeled "Node" to spawn a node, and a button labeled "Link" to create a link. The UI elements below the Node button activates when nodes have been selected, which allows the user to edit properties of the selected nodes. The same pattern applies to the link menu, which is only active where there exists two nodes selected that contain a link.
 
 ## Requirements of Build View
-TBW
+TODO
 
 ## Elements of Build View
 The main building blocks of the build view are the Node and Link. This allows for a simple building space which still allows for the creation of a complex traffic system. 
@@ -40,18 +40,40 @@ In the upper left hand corner of the Build View, there is the ability for the us
 
 ## C# Files
 ### BuildViewBackground.cs
+This file controls the interaction between the user and the background. This file ensures that the background persists with camera zooming, movement, and has the appropriate behavior when a user clicks the background (de-select all nodes). 
+
+### Link.cs
+This file contains all of the getters and setters for game objects of type link. This contains most of the attributes of a link, but not the interactions a user can have with it. 
+
+### Node.cs
+This file contains all of the getters and setters for game objects of type node. This contains most of the attributes of a node, but not the interactions a user can have with it. 
+
 ### BuildViewLink.cs
+This file describes the action for a link prefab in the Build View scene. This consists of link and node objects which are described in Link.cs and Node.cs, respectively. This class both handles the creation of links as well as how user interactions with links are handled in Build View.
+
 ### BuildViewNode.cs
+This file describes all user interactions for a node prefab in the Build View scene. This consists of a node object as defined by Node.cs. 
+
 ### BuildViewSelectionHandler.cs
+This file handles user selection and deselection of nodes, both adding them into a list for further usage as well as changing sprites to reflect the selection state to the user. This file also handles the creation of links between selected nodes. 
+
 ### Compiler.cs
-This file contains the workings for the Compiler (more on the compiler in the Compiler Section)
+This file contains the workings for the Compiler (more on the compiler in the Compiler Section).
 
 ### ErrorView.cs
+This file handles the Build View error message the Compiler will generate if there is an invalid traffic system. This does not include the change of the node sprite to reflect the problematic nodes. 
+
 ### FileBrowser.cs
+This file contains the code to generate a file browser for selecting files or folders at runtime [**Note:** this open-sourced code was taken from the Unity Community Wiki].
+
 ### GUILayoutx.cs
+This file handles the GUI of FileBrowser.cs [**Note:** this open-sourced code was taken from the Unity Community Wiki]. 
+
 ### ImageFileFinder.cs
-### Link.cs
-### Node.cs
+This file provides the buttons on the Build View Scene that invokes the file browser to choose a background file [**Note:** the current iteration of this file uses deprecated Unity functions].
+
+### CameraHandler.cs
+This file is a part of the entirety of Beep Beep (i.e. both the Build View and Sim View). This file controls the behavior of the camera (i.e. the ability to move the camera and to scroll in and out). 
 
 ## Backlog Tasks
 The following are tasks that Team Beep Beep will like to implement in the future.

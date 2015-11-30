@@ -13,18 +13,21 @@ The main building blocks of the build view are the Node and Link. This allows fo
 Nodes represent an area of a traffic system where an action can occur. This action could be a traffic light, a stop sign, a change in the speed limit, a source of cars, a destination for car, et. cetera. This makes the node a very powerful component of the Build View. Nodes are created via clicking the Node button in inspector view and once clicked, can be modified using the inspector view. 
 
 The following are attributes of a node:
-- Id
-- Is Source?
-- Is Sink?
-- Behavior (i.e. Stop Light, Stop Sign, or none)
+- Id (name)
+- Is Source? (i.e. can this node produce cars?)
+- Is Sink? (i.e. can this node destroy appropriate cars?) _This may become deprecated as a car may simply destroy itself when it hits its destination_
+- Is Connected? (i.e. does this node have at least one link attached to it?)
+- Number of Connections (i.e. how many links are attached to it?)
+- Node type (i.e. is node to act like a Stop Light, Stop Sign, or neither?)
 
 ### Link
 Links represent connections between two nodes, mainly a street or a road. A link can only be created if two or more nodes are selected and the "Link" button. Currently, this will generate a one lane uni-directional link (with an arrow indicating the direction). 
 
 The following are attributes of a link:
 - Number of lanes
-- Direction
-- Source, Destination 
+- Is bidirectional? 
+
+In the future, we may also include other attributes such as speed limit or length. 
 
 ## Inspector View
 TODO

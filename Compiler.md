@@ -10,17 +10,33 @@ To activate the compiler, and the move to the Simulation View, a user only has t
 - Called by the compiler button in the game world
 - Calls error checking and gameobject conversion 
 
-### Converting buildview gameobjects to simview gameobjects
+### Converting Build View Gameobjects to Sim View Gameobjects
 - Fetching of Nodes and Links
 - Remove buildview components and add a controller component. The controller is responsible for adding simview components set by the user.
 - Change the gameobject's name
 
 ### Error Checking
-- Fetches all nodes
-- Determine if nodes are all connected to at least one link
-- Changes disconnected node's sprite component
+This component of the compiler fetches all nodes and determines if nodes are all connected to at least one link (using _isConnected property of the node). If the compiler determines that there is at least one node not connected to another node via link, the compiler will change the respected disconnected node's sprite component to one with orange highlighting as well as will send and error message back to ErrorView.cs to be shown in Build View. 
+
+### Pathfinding 
+The compiler will also analyze the nodes and determine the initial paths for cars. Currently, pathfinding is implemented using the following algorithm:
+1. A link has an impedance/resistance
+2. Sum up the impedance of each path, and take the best one
+3. Add randomness so that not every car takes the same path
+_This impedance is calculated regularly, so that paths may change_
+
+How a route will be chosen:
+Let i be an index for each route that is available between an OD pair.
+Let c_i be the cost or impedance of traveling on that route (for now, travel distance)
+ 
+The probability of taking route i = where is a positive scale parameter that the user should be able to select/modify.
+ 
+Using these probabilities, each vehicle should randomly select one of the paths. The higher the probability, the more likely that path should be selected.
 
 ## C# Files
 ### Compiler.cs
+This file contains all the behavior for the compiler and its actions. 
 
 ## Backlog Tasks
+### Optimization and Length Conversion
+In the future, we would like to see if there any way to optimize the compiler's process, as the compiler's computations have the potential to build up with larger systems. Also there may be a need to have a scaling system with links when converting to roads in Sim View. This process should most likely be done in the compilation step.

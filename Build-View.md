@@ -4,7 +4,12 @@ The Build View is the section of the Beep Beep project that allows the user to c
 The inspector is the UI on the right side of the screen. This is the largest control menu in Build View, and is expected to be the menu most used. It contains a button labeled "Node" to spawn a node, and a button labeled "Link" to create a link. The UI elements below the Node button activates when nodes have been selected, which allows the user to edit properties of the selected nodes. The same pattern applies to the link menu, which is only active where there exists two nodes selected that contain a link.
 
 ## Requirements of Build View
-TODO
+The Build View Scene must allow a user to: 
+* Arrange nodes and connect them with links
+* Set attributes to specific links and nodes
+* Change the background and see it reflected in the current canvas and Sim View
+* Easily navigate the canvas as well as being able to zoom in and out
+* Start the process to Sim View and reflect any errors in the current traffic system
 
 ## Elements of Build View
 The main building blocks of the build view are the Node and Link. This allows for a simple building space which still allows for the creation of a complex traffic system. 
@@ -30,13 +35,19 @@ The following are attributes of a link:
 In the future, we may also include other attributes such as speed limit or length. 
 
 ## Inspector View
-TODO
+The Inspector View, located consistently on the right hand side of the screen, allows the user to customize their traffic system by manipulating nodes and links. This is also the view where a user can generate nodes and links to place in their traffic system using the appropriate "Node" and "Link" buttons. Note however, that to use the Link button at least two nodes need to be selected (selection is reflected by a blue highlight around the node). 
+
+When a node is selected, their properties (such as type, is Source, and is Sink) will be reflected and available to manipulated in the Inspector View. If multiple nodes are selected, properties that are not uniform between the selected nodes will be greyed out. However, a user can still modify properties, but the modified property will be apply to _all currently selected nodes.
 
 ## Other Features
 These are other key features that are implemented in Build View. 
 
 ### Canvas Movement and Zooming
-TODO
+A user can zoom in and out of the canvas by scrolling in or out. The background and all building elements will appropriately re-sized. 
+
+Also, a user can either (1) middle click and drag or (2) space bar click and drag to move around the canvas. 
+
+Lastly, if a user wishes to de-select all currently selected nodes, the user can click the background to do so. 
 
 ### Background Selection 
 In the upper left hand corner of the Build View, there is the ability for the user to select an image to be set as the background of the Build View and Sim View. This is for the use case of a user trying to mimic an already existing traffic system and wanting to see the real world applications of the simulation. If no background is chosen, the background of the Build View will remain black and the background of the Sim View will remain white to provide a clean (yet discernible) UI. 

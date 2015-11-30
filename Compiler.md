@@ -9,10 +9,12 @@ To activate the compiler, and the move to the Simulation View, a user only has t
 ### Initialization
 - Called by the compiler button in the game world
 - Calls error checking and gameobject conversion 
+
 ### Converting buildview gameobjects to simview gameobjects
 - Fetching of Nodes and Links
 - Remove buildview components and add a controller component. The controller is responsible for adding simview components set by the user.
 - Change the gameobject's name
+
 ### Error Checking
 - Fetches all nodes
 - Determine if nodes are all connected to at least one link

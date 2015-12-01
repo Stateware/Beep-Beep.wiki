@@ -9,12 +9,34 @@ The Sim View must:
 
 ## Elements of Sim View
 ### Action Points
-
+An action point is the Sim View translation for a node which implements the node type of that specific node in Build View (i.e. a traffic light, stop sign, or simply a part on a road). The action point has similar properties as a node. 
 
 ### Roads
-A road is a unidirectional lane or lanes for a car--this means that a bidirectional one lane link in Build View would translate to two roads. 
+A road is a unidirectional lane or lanes for a car--this means that a bidirectional one lane link in Build View would translate to two roads. This was done for simpler path navigation and movement for a car (as the path a car should take is defined as a vector of roads). These are objects on which cars can travel and change lanes.
+
+A Road has the following attributes:
+- Origin
+- Destination
+- Line Renderer (to place on screen with correct number of lanes)
+- Length
+- Number of Lanes
+- List of cars currently on the road
 
 ### Cars
+Cars obviously represent cars navigating throughout the traffic system. 
+
+A singular car has the following attributes:
+- Path (a collection of roads)
+- Current Road Index for Path
+- Maximum Speed
+- Current Speed
+- Angle (i.e. current direction the car is on the Sim View plane)
+- Reaction Time
+- Acceleration Rate
+- Deceleration Rate
+- Origin
+- Destination
+
 For the models on how a car should respond to certain elements, such as other cars, see the docs folder of the coding repository. 
 
 ## C# Files

@@ -12,21 +12,39 @@ The Sim View must:
 
 
 ### Roads
-
+A road is a unidirectional lane or lanes for a car--this means that a bidirectional one lane link in Build View would translate to two roads. 
 
 ### Cars
 For the models on how a car should respond to certain elements, such as other cars, see the docs folder of the coding repository. 
 
 ## C# Files
 ### ActionPointController.cs
+This file contains all of the behavior for action points in the Sim View and the conversion between the previous node properties to the proper action point (with appropriate behavior in the simulation). 
+
 ### CarSpawn.cs
+This file contains all of the code on how to spawn a car prefab at an action point. 
+
 ### RoadController.cs
+This file contains the conversion behavior from a link into a road. 
+
 ### SimViewCar.cs
+This file contains all of the behavior of a singular car gameobject in Sim View. 
+
 ### SimViewRoad.cs
+This file contains all of the base behavior of a road gameobject in Sim View. 
+
+**The following subclasses exist as there can only be a maximum of four lanes in a singular direction.**
 ### SimViewRoadOne.cs
+This file contains all the specific behavior for a one lane road. This class is inherits from the SimViewCar class. 
+
 ### SimViewRoadTwo.cs
+This file contains all the specific behavior for a two lane road. This class is inherits from the SimViewCar class. 
+
 ### SimViewRoadThree.cs
+This file contains all the specific behavior for a three lane road. This class is inherits from the SimViewCar class. 
+
 ### SimViewRoadFour.cs
+This file contains all the specific behavior for a four lane road. This class is inherits from the SimViewCar class. 
 
 ## Backlog Tasks
 The following are features that Team Beep Beep would like to implement in the future.

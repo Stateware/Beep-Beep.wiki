@@ -12,6 +12,7 @@ With this workflow a user can create a traffic system, ensure that it is a valid
 
 ## **The Build View:**
 The build view is where the users can build the traffic network by assigning links and nodes to desired place of the network. 
+
 For links, the user will be able to spawn a link between two selected nodes with the direction from first selected to the second selected node. The links will also show the direction in repetitive arrows indicating the direction. In order to adjust the links, the user will be able to click on the link and hold to move the link to desired place on the screen along with the nodes attached. 
 
 For nodes ...

@@ -10,14 +10,5 @@ Beep Beep consists of three main elements: **the Build View**, **the Compiler**,
 
 With this workflow a user can create a traffic system, ensure that it is a valid and connected traffic system, and see how cars will react in said system. 
 
-## **The Build View:**
 
-## **The Compiler:**
-
-## **The Sim View:**
-The sim view is basically where the simulation happens with built roads, intersections and cars moving on the screen for research. At this stage, users will not have the ability to move around the roads anymore.
-
-The roads are built with a designated road controller that takes all the links from the build view and add components of roads to the original links. This task is accomplished by a polymorphism class of road hierarchy with roads of different kinds to avoid redundancy of coding. Roads with different numbers of lanes will have different appearances in the sim view for better illustration purpose.
-
-The cars currently run in the pre-defined path of vectors on the screen which are supposed to be assigned by the compiler. 
 

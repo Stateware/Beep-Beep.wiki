@@ -1,6 +1,8 @@
 ## Overview
 The Build View is the section of the Beep Beep project that allows the user to construct traffic networks that can be simulated in the Simulator View. This view is constructed as a Unity3D Scene called [BuildViewScene](https://github.com/Stateware/Beep-Beep/blob/master/Assets/BuildViewScene.unity). It is initially loaded as a mostly empty scene containing the Inspector, the Workflow Controller, the Error Display. Using the inspector, the user can spawn nodes, create links. These components are the core of the Build View.
 
+The build view is where the users can build the traffic network by assigning links and nodes to desired place of the network. 
+
 The inspector is the UI on the right side of the screen. This is the largest control menu in Build View, and is expected to be the menu most used. It contains a button labeled "Node" to spawn a node, and a button labeled "Link" to create a link. The UI elements below the Node button activates when nodes have been selected, which allows the user to edit properties of the selected nodes. The same pattern applies to the link menu, which is only active where there exists two nodes selected that contain a link.
 
 ## Requirements of Build View
@@ -33,6 +35,8 @@ The following are attributes of a link:
 - Is bidirectional? 
 
 In the future, we may also include other attributes such as speed limit or length. 
+
+For links, the user will be able to spawn a link between two selected nodes with the direction from first selected to the second selected node. The links will also show the direction in repetitive arrows indicating the direction. In order to adjust the links, the user will be able to click on the link and hold to move the link to desired place on the screen along with the nodes attached. 
 
 ## Inspector View
 The Inspector View, located consistently on the right hand side of the screen, allows the user to customize their traffic system by manipulating nodes and links. This is also the view where a user can generate nodes and links to place in their traffic system using the appropriate "Node" and "Link" buttons. Note however, that to use the Link button at least two nodes need to be selected (selection is reflected by a blue highlight around the node). 

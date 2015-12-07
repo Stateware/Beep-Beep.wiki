@@ -1,6 +1,10 @@
 ## Overview
 The Simulation View, or Sim View, is the last step in the process of Beep Beep. This view is constructed as a Unity3D Scene called [SimViewScene](https://github.com/Stateware/Beep-Beep/blob/master/Assets/SimViewScene.unity).  Within the Sim View, Car models will generate on the already defined traffic system (built and compiled by the user in the Build View) and behave according to predefined parameters. This behavior includes reaching a predefined destination, reacting to other cars, reacting to traffic lights and stop signs, acceleration/deceleration, and lane changing.
 
+The sim view is basically where the simulation happens with built roads, intersections and cars moving on the screen for research. At this stage, users will not have the ability to move around the roads anymore.
+
+The roads are built with a designated road controller that takes all the links from the build view and add components of roads to the original links. This task is accomplished by a polymorphism class of road hierarchy with roads of different kinds to avoid redundancy of coding. Roads with different numbers of lanes will have different appearances in the sim view for better illustration purpose. The cars currently run in the pre-defined path of vectors on the screen which are supposed to be assigned by the compiler. 
+
 ## Requirements of Sim View
 The Sim View must:
 * Simulate the traffic in accordance to the previously built traffic system

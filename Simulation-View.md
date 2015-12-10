@@ -47,9 +47,6 @@ For the models on how a car should respond to certain elements, such as other ca
 ### ActionPointController.cs
 This file contains all of the behavior for action points in the Sim View and the conversion between the previous node properties to the proper action point (with appropriate behavior in the simulation). 
 
-### CarSpawn.cs
-This file contains all of the code on how to spawn a car prefab at an action point. 
-
 ### RoadController.cs
 This file contains the conversion behavior from a link into a road. 
 
